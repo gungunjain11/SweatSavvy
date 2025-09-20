@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SweatSavvy - Health</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+    <link href="styles.css" rel="stylesheet"/>
+    <style>
+        .health-container {
+            padding: 20px;
+        }
+        .greeting {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .greeting span {
+            font-size: 24px;
+        }
+        .diet-plan {
+            border: 1px solid #000;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .diet-plan button {
+            background-color: #333;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .goals {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .check-in {
+            background-color: #ffb6c1;
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .check-in span {
+            font-size: 18px;
+        }
+        .health-overview {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .overview-cards {
+            display: flex;
+            justify-content: space-between;
+        }
+        .card {
+            border: 1px solid #000;
+            padding: 10px;
+            width: 45%;
+            text-align: center;
+            border-radius: 5px;
+        }
+        .card img {
+            width: 50px;
+            height: 50px;
+        }
+        .card .value {
+            font-size: 24px;
+            margin-top: 10px;
+        }
+        .card .label {
+            font-size: 16px;
+        }
+        .images {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .images img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>SweatSavvy</h2>
+        <p style="text-align: center;">
+            Welcome Kaavya
+            <i class="fas fa-user-circle"></i>
+        </p>
+        <a href="settings.html">
+            <i class="fas fa-cog"></i>
+            Settings
+        </a>
+        <a href="index.html">
+            <i class="fas fa-home"></i>
+            Home
+        </a>
+        <a href="trainers.html">
+            <i class="fas fa-dumbbell"></i>
+            Trainers
+        </a>
+        <a href="community.html">
+            <i class="fas fa-users"></i>
+            Community
+        </a>
+        <a href="products.html">
+            <i class="fas fa-shopping-cart"></i>
+            Products
+        </a>
+        <a href="purchases.html">
+            <i class="fas fa-receipt"></i>
+            My purchases
+        </a>
+        <a href="health.html">
+            <i class="fas fa-heartbeat"></i>
+            Healthcare
+        </a>
+        <a href="consultancy.html">
+            <i class="fas fa-comments"></i>
+            Consultancy
+        </a>
+        <a href="rental.html">
+            <i class="fas fa-clipboard-list"></i>
+            Rents
+        </a>
+        <div class="logo">
+            <img alt="SweatSavvy logo" height="70" src="https://storage.googleapis.com/a1aa/image/sQmvIzcgf4UdfUAvdJNwTU2mC5RqaKtuydeRYJfJLnVgTxNOB.jpg" width="100" style="filter: hue-rotate(180deg);"/>
+        </div>
+    </div>
+    <div class="main-content">
+        <div class="header">Healthcare</div>
+        <div class="health-container">
+            <div class="greeting">
+                Hi, Kaavya!
+                <span>👋</span>
+            </div>
+            <div class="diet-plan">
+                <div>Personalized Diet Plan</div>
+                <button>SUBSCRIBE</button>
+                <div>Get yours today!</div>
+            </div>
+            <div class="images">
+                <img alt="Person doing a headstand in pink workout clothes" height="100" src="https://storage.googleapis.com/a1aa/image/lzvWeDfT3LqUBU1qXcRXEoG1H1Mt7SpyfofJExkNJaftyubcC.jpg" width="100"/>
+                <img alt="Person riding a bicycle in orange outfit" height="100" src="https://storage.googleapis.com/a1aa/image/5KDysU10hVrDH5iO7iFFvAOe1kjhKW2tfuiZf3Dqmn7ps7GnA.jpg" width="100"/>
+            </div>
+            <div class="goals">GOALS</div>
+            <div class="check-in">
+                <span>Check-in</span>
+                <span>➔</span>
+            </div>
+            <div class="health-overview">Health Overview</div>
+            <div class="overview-cards">
+                <div class="card">
+                    <div class="label">STEPS</div>
+                    <img alt="Person running" height="50" src="https://storage.googleapis.com/a1aa/image/xtzmx7mjt7ZuCJ12JS5clH3LTDelgZIDefCNq5OnvQjvs7GnA.jpg" width="50"/>
+                    <div class="value">1700</div>
+                </div>
+                <div class="card">
+                    <div class="label">HEART RATE</div>
+                    <div class="value">82</div>
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="card">
+                    <div class="label">CALORIES</div>
+                    <div class="value">405</div>
+                    <i class="fas fa-fire"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SweatSavvy - My Purchases</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+    <link href="styles.css" rel="stylesheet"/>
+    <style>
+        .purchase-container {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+        }
+        .form-container, .active-container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 48%;
+        }
+        .form-container input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .form-container button {
+            background-color: #ff6f61;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+        }
+        .active-container {
+            display: flex;
+            flex-direction: column;
+            margin-left: 20px;
+        }
+        .active-container .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #ccc;
+        }
+        .active-container .item:last-child {
+            border-bottom: none;
+        }
+        .active-container .item button {
+            background-color: #ff6f61;
+            color: white;
+            padding: 5px 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+        .active-container .item button.cancel {
+            background-color: #ccc;
+        }
+        .purchase-tabs {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .purchase-tabs div {
+            cursor: pointer;
+            padding: 10px;
+            font-weight: bold;
+        }
+        .purchase-tabs .active {
+            color: #ff6f61;
+            border-bottom: 2px solid #ff6f61;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>SweatSavvy</h2>
+        <p style="text-align: center;">
+            Welcome Kaavya
+            <i class="fas fa-user-circle"></i>
+        </p>
+        <a href="settings.html">
+            <i class="fas fa-cog"></i>
+            Settings
+        </a>
+        <a href="index.html">
+            <i class="fas fa-home"></i>
+            Home
+        </a>
+        <a href="trainers.html">
+            <i class="fas fa-dumbbell"></i>
+            Trainers
+        </a>
+        <a href="community.html">
+            <i class="fas fa-users"></i>
+            Community
+        </a>
+        <a href="products.html">
+            <i class="fas fa-shopping-cart"></i>
+            Products
+        </a>
+        <a href="purchases.html">
+            <i class="fas fa-receipt"></i>
+            My purchases
+        </a>
+        <a href="health.html">
+            <i class="fas fa-heartbeat"></i>
+            Healthcare
+        </a>
+        <a href="consultancy.html">
+            <i class="fas fa-comments"></i>
+            Consultancy
+        </a>
+        <a href="rental.html">
+            <i class="fas fa-clipboard-list"></i>
+            Rents
+        </a>
+        <div class="logo">
+            <img alt="SweatSavvy logo" height="70" src="https://storage.googleapis.com/a1aa/image/sQmvIzcgf4UdfUAvdJNwTU2mC5RqaKtuydeRYJfJLnVgTxNOB.jpg" width="100" style="filter: hue-rotate(180deg);"/>
+        </div>
+    </div>
+    <div class="main-content">
+        <div class="header">My Purchases</div>
+        <div class="purchase-container">
+            <div class="form-container">
+                <div class="purchase-tabs">
+                    <div class="transaction active">Transaction</div>
+                    <div class="active-tab">Active</div>
+                </div>
+                <input type="text" placeholder="Buying/Renting From">
+                <input type="text" placeholder="Name(Course/Service/Equipment)">
+                <input type="text" placeholder="Validity">
+                <input type="text" placeholder="Amount">
+                <button>PAY</button>
+            </div>
+            <div class="active-container">
+                <div class="item">
+                    <div>
+                        <strong>Sir. Yogesh</strong><br>
+                        Offline Yoga Classes<br>
+                        Batch: 2(23rd Sep 2024)
+                    </div>
+                    <div>
+                        <button>Visit</button>
+                        <button class="cancel">Cancel</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <div>
+                        <strong>Mrs. Richa</strong><br>
+                        Online Zumba Classes<br>
+                        Batch: 1(1st Sep 2024)
+                    </div>
+                    <div>
+                        <button>Visit</button>
+                        <button class="cancel">Cancel</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

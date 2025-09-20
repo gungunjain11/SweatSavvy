@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SweatSavvy - Products</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+    <link href="styles.css" rel="stylesheet"/>
+    <style>
+        .banner {
+            position: relative;
+            text-align: center;
+            color: white;
+        }
+        .banner img {
+            width: 100%;
+            height: auto;
+        }
+        .banner .subscribe {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background-color: rgba(255, 0, 0, 0.8);
+            padding: 10px;
+            font-size: 14px;
+        }
+        .banner .new-release {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: #ff4d4d;
+            padding: 10px;
+            font-size: 14px;
+        }
+        .products {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            background-color: white;
+        }
+        .product {
+            text-align: center;
+            width: 30%;
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .product img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+        }
+        .product .price {
+            font-size: 18px;
+            color: #333;
+            margin: 10px 0;
+        }
+        .product .name {
+            font-size: 16px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .product .buy-button {
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .product .seller {
+            font-size: 12px;
+            color: #666;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>SweatSavvy</h2>
+        <p style="text-align: center;">
+            Welcome Kaavya
+            <i class="fas fa-user-circle"></i>
+        </p>
+        <a href="settings.html">
+            <i class="fas fa-cog"></i>
+            Settings
+        </a>
+        <a href="index.html">
+            <i class="fas fa-home"></i>
+            Home
+        </a>
+        <a href="trainers.html">
+            <i class="fas fa-dumbbell"></i>
+            Trainers
+        </a>
+        <a href="community.html">
+            <i class="fas fa-users"></i>
+            Community
+        </a>
+        <a href="products.html">
+            <i class="fas fa-shopping-cart"></i>
+            Products
+        </a>
+        <a href="purchases.html">
+            <i class="fas fa-receipt"></i>
+            My purchases
+        </a>
+        <a href="health.html">
+            <i class="fas fa-heartbeat"></i>
+            Healthcare
+        </a>
+        <a href="consultancy.html">
+            <i class="fas fa-comments"></i>
+            Consultancy
+        </a>
+        <a href="rental.html">
+            <i class="fas fa-clipboard-list"></i>
+            Rents
+        </a>
+        <div class="logo">
+            <img alt="SweatSavvy logo" height="70" src="https://storage.googleapis.com/a1aa/image/sQmvIzcgf4UdfUAvdJNwTU2mC5RqaKtuydeRYJfJLnVgTxNOB.jpg" width="100" style="filter: hue-rotate(180deg);"/>
+        </div>
+    </div>
+    <div class="main-content">
+        <div class="header">Products</div>
+        <br>
+        <div class="banner">
+            <img alt="A close-up of a smoothie with blackberries and mint leaves" height="300" src="https://storage.googleapis.com/a1aa/image/k28VpszrB6KrLtlSdsOqZuiI3358RRlrdX6tsFwOLoIlb34E.jpg" width="800"/>
+            <div class="subscribe">
+                SUBSCRIBE NOW !!
+                <br/>
+                Protein Smoothies
+                <br/>
+                From Ms.Rachna's Home
+            </div>
+            <div class="new-release">NEW RELEASE</div>
+        </div>
+        <div class="products">
+            <div class="product">
+                <img alt="A pair of silk ballet shoes" height="100" src="https://storage.googleapis.com/a1aa/image/mfUmOcVqY4Wub6fmeCeuen1wfbwlaV8Yha0ZjccbcsCgkb34E.jpg" width="100"/>
+                <div class="price">Rs.2500</div>
+                <div class="name">Silk ballet Shoes</div>
+                <button class="buy-button">Buy</button>
+                <div class="seller">
+                    Seller: Ms.Nohra's Studio
+                    <br/>
+                    Specially crafted wooden tipped shoes for comfortable grip
+                </div>
+            </div>
+            <div class="product">
+                <img alt="A pair of swimming goggles" height="100" src="https://storage.googleapis.com/a1aa/image/mVfZnuRBQx0cAiiLVQeElRAD66RZAoGBX1ucPCz6zZAVudjTA.jpg" width="100"/>
+                <div class="price">Rs.200</div>
+                <div class="name">Whipper Swimming Goggles</div>
+                <button class="buy-button">Buy</button>
+                <div class="seller">
+                    Seller: Msports
+                    <br/>
+                    Special whipped goggles for effortless swimming
+                </div>
+            </div>
+            <div class="product">
+                <img alt="A set of colorful sweat bands" height="100" src="https://storage.googleapis.com/a1aa/image/pdeeqooykrjGGkfC4C3xa8Fk2DEhOEWWcPMUSYyRfoPG52NOB.jpg" width="100"/>
+                <div class="price">Rs.250</div>
+                <div class="name">Sweat Band</div>
+                <button class="buy-button">Buy</button>
+                <div class="seller">
+                    Seller: Robeta's Gym
+                    <br/>
+                    New microabsorbent sweat bands
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
