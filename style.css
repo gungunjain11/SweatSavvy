@@ -1,0 +1,198 @@
+/* Common styles for SweatSavvy application */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #ff5e5e;
+    height: 100vh;
+    position: fixed;
+    color: white;
+    padding-top: 20px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: white;
+    display: block;
+    padding: 5px 10px;
+    font-size: 18px;
+}
+
+.sidebar a:hover {
+    background-color: #FF4C3B;
+}
+
+.sidebar .logo {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.sidebar .logo img {
+    width: 100px;
+    border-radius: 50%;
+    filter: hue-rotate(180deg);
+}
+
+.main-content {
+    margin-left: 250px;
+    padding: 20px;
+}
+
+.header {
+    background-color: #D3D3D3;
+    padding: 10px;
+    text-align: center;
+    font-size: 24px;
+    color: #FF6F61;
+}
+
+.welcome {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.welcome h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+.welcome img {
+    width: 150px;
+    margin-top: 10px;
+    filter: hue-rotate(180deg);
+}
+
+.description {
+    background-color: #B2F2BB;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 18px;
+    margin: 20px auto;
+    width: 80%;
+    text-align: center;
+}
+
+.footer {
+    background-color: #FF6F61;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    position: relative;
+    bottom: 20px;
+    width: calc(100% - 250px);
+    left: 250px;
+    margin-top: 20px;
+}
+
+.contact {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    border: 1px solid #D3D3D3;
+    border-radius: 10px;
+    width: 80%;
+    margin: 40px auto;
+}
+
+.contact p {
+    margin: 5px 0;
+}
+
+.contact i {
+    margin-right: 10px;
+}
+
+/* Common form styles */
+.container {
+    width: 80%;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.tabs a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-bottom: 2px solid transparent;
+}
+
+.tabs a.active {
+    border-bottom: 2px solid #ff5e5e;
+    color: #ff5e5e;
+}
+
+.form-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.form-container .left, .form-container .right {
+    width: 48%;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.profile-pic {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-pic img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+
+.save-btn {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.save-btn button {
+    background-color: #ff5e5e;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
